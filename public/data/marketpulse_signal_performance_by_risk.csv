@@ -1,4 +1,4 @@
 risk_level,snapshot_count,complete_count,avg_forecast_30d_upside_pct,avg_return_5d_pct,avg_return_10d_pct,avg_return_30d_pct,hit_rate_30d_pct
-Low Risk,35182,26808,1.1268,0.3738,0.6115,1.4972,48.15
-Medium Risk,19405,15065,1.1849,0.1794,0.3582,1.694,47.33
-High Risk,6601,5198,0.7485,-0.5994,-0.9804,-1.82,49.48
+Low Risk,35478,27141,1.1315,0.3936,0.6018,1.5264,48.38
+Medium Risk,19562,15205,1.192,0.229,0.3668,1.7043,47.38
+High Risk,6662,5239,0.7946,-0.463,-0.8834,-1.8713,49.61
