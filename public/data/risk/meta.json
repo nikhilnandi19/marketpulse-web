@@ -1,12 +1,12 @@
 {
-  "exported_at": "2026-12-03T21:42:37+00:00",
+  "exported_at": "2026-12-05T03:44:52+00:00",
   "source": "Yahoo Finance via yfinance, auto_adjust=True (split- and dividend-adjusted close)",
   "methodology_version": "1.0.0",
   "benchmark": "SPY",
   "first_date": "2017-12-01",
-  "last_date": "2026-12-03",
-  "calendar_days": 2263,
-  "symbols_written": 513,
+  "last_date": "2026-12-04",
+  "calendar_days": 2264,
+  "symbols_written": 512,
   "symbols_skipped": {},
   "symbols_with_suspect_jumps": [
     {

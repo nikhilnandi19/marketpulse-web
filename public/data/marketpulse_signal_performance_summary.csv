@@ -1,6 +1,6 @@
 signal_category,snapshot_count,pending_count,partial_count,complete_count,avg_forecast_30d_upside_pct,avg_return_5d_pct,avg_return_10d_pct,avg_return_30d_pct,hit_rate_5d_pct,hit_rate_10d_pct,hit_rate_30d_pct
-Needs Further Review,20442,710,3829,15903,0.1599,0.3019,0.6479,1.3751,50.09,51.77,48.6
-Stable Watchlist,18361,845,3123,14393,-0.0013,0.3402,0.5309,0.9415,50.32,50.76,50.3
-Potential Opportunity,13258,316,2953,9989,9.5683,-0.0478,0.1538,0.385,49.48,50.78,50.7
-Weak Fundamentals / Negative Forecast,9141,203,2033,6905,-8.1051,0.68,0.0846,3.4275,47.07,51.67,41.82
-High Volatility Speculative,1013,40,67,906,13.6577,-1.8449,-2.0875,-4.9171,39.88,39.27,37.31
+Needs Further Review,20623,706,3875,16042,0.1768,0.3026,0.6768,1.3742,50.01,51.63,48.73
+Stable Watchlist,18489,786,3224,14479,0.0001,0.3384,0.5588,0.9373,50.3,50.68,50.29
+Potential Opportunity,13425,420,2781,10224,9.5534,-0.0501,0.1657,0.4117,49.43,50.84,50.94
+Weak Fundamentals / Negative Forecast,9164,149,2061,6954,-8.1051,0.691,0.1372,3.3603,46.92,51.35,41.99
+High Volatility Speculative,1026,52,64,910,13.6418,-1.8419,-2.062,-4.9096,39.94,39.46,37.25
