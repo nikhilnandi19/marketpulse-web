@@ -1,2 +1,2 @@
 companies_analyzed,avg_forecast_30d_upside_pct,avg_model_mape,avg_annualized_volatility_pct,avg_profit_margin_pct,positive_forecast_count,neutral_forecast_count,negative_forecast_count,potential_opportunities,stable_watchlist,needs_further_review,weak_negative,high_volatility_speculative,latest_market_date,forecast_horizon_days,backtest_window_days,future_forecast_rows,backtest_rows,dynamic_weight_rows
-512,-2.9232606512713115,1.6574455761052296,35.89097622740662,14.033380743343885,66,109,337,25,109,182,188,8,2026-12-17,30,90,15360,46080,3072
+511,-0.5474052870528704,1.6585666925038993,35.92067804049153,13.999040936780641,124,145,242,46,145,191,107,22,2026-12-21,30,90,15330,45990,3066
