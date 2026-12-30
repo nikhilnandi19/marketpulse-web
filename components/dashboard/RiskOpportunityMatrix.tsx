@@ -227,8 +227,7 @@ export default function RiskOpportunityMatrix({ companies, snapshots, watchedSym
       {/* ── Header and reading guide ─────────────────────────────────────── */}
       <header className="flex flex-wrap items-end justify-between gap-x-8 gap-y-4">
         <div className="min-w-0 flex-[1_1_320px]">
-          <p className={`${RISE} text-sm text-[#8c909f]`}>Forecast against risk</p>
-          <h1 className={`${RISE} mt-2 text-[clamp(2.25rem,4.5vw,3.25rem)] font-semibold leading-[1.05] tracking-[-0.04em] [animation-delay:60ms]`}>
+          <h1 className={`${RISE} text-[clamp(2.75rem,7vw,5rem)] font-semibold leading-[1.02] tracking-[-0.045em] [animation-delay:60ms]`}>
             Risk{' '}
             <span className="bg-[linear-gradient(135deg,#d0bcff_0%,#4edea3_100%)] bg-clip-text pb-1 text-transparent">Matrix</span>
           </h1>
