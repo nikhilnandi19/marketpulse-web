@@ -881,7 +881,17 @@ export default function Home() {
               )}
               {activeTab === 'forecast' && <ForecastPerformance companies={companies} actualVsPredicted={actualVsPredicted} futureForecast={futureForecast} defaultSymbol={selectedCompany?.symbol} />}
               {activeTab === 'sector' && <SectorComparison sectors={sectors} onNavigateToExplorer={navigateToExplorer} />}
-              {activeTab === 'matrix' && <RiskOpportunityMatrix companies={companies} onSelectCompany={navigateToForecast} />}
+              {activeTab === 'matrix' && (
+                <RiskOpportunityMatrix
+                  companies={companies}
+                  snapshots={signalSnapshots}
+                  watchedSymbols={watchedSymbols}
+                  onToggleWatchlist={toggleWatchlist}
+                  onSelectCompany={navigateToForecast}
+                  onViewAI={navigateToAI}
+                  onOpenSignals={() => switchTab('signals')}
+                />
+              )}
               {activeTab === 'signals' && (
                 <SignalPerformance
                   snapshots={signalSnapshots}
